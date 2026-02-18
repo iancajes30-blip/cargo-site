@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>CarGo</title>
+</head>
+<body>
+<header>
+    <a href="#" class="brand-logo">Car<span>Go</span></a>
+    <ul class="nav-bar">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#models">Models</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#register"><button>Register</button></a></li>
+    </ul>
+</header>
+
+<!-- Mobile Header Navigation -->
+<header class="mobile-header">
+  <a href="#" class="brand-logo">Car<span>Go</span></a>
+
+  <div class="menu-btn" id="menu-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#models">Models</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a href="#register"><button>Register</button></a>
+</nav>
+<!-- End Mobile Header Navigation -->
+
+<section class="hero-section" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-car"></div>
+    <div class="hero-container">
+    <div>
+    <div>
+    <h1>Drive Your Journey, Your Way</h1>
+    <p>Affordable, reliable, and hassle-free car rentals with <span>CarGo</span> — wherever the road takes you.</p>
+    </div>
+    <div class="hero-button">
+        <a href="#book"><button id="book-ride">Book Ride <img src="assets/check (1).png" alt=""></button></a>
+        <a href="#steps"><button id="learn-more">Learn More <img src="assets/right-arrow.png" alt=""></button></a>
+    </div>
+    </div>
+    <!--
+    <div class="hero-image">
+        <img src="assets/Hero.png" alt="CarHero">
+    </div>
+    -->
+    </div>
+</section>
+<section class="book-section" id="book">
+    <div class="book-container">
+        <h1>Book a car</h1>
+        <div class="book-form">
+            <div class="book-input">
+            <span>
+                <img src="assets/car.png" alt="">
+                Select Your Car Type<span>*</span>
+            </span>
+            <select id="cars" name="car" required>
+            </select>
+            </div>
+
+            <div class="book-input">
+            <span>
+                <img src="assets/location-pin.png" alt="">
+                Pick-up<span>*</span>
+            </span>
+            <select id="pick-up" name="car">
+            </select>
+            </div>
+
+            <div class="book-input">
+            <span>
+                <img src="assets/location-pin.png" alt="">
+                Drop-of<span>*</span>
+            </span>
+            <select id="drop-off" name="car">
+            </select>
+            </div>
+
+            <div class="book-input">
+            <span>
+                <img src="assets/calendar.png" alt="">
+                Pick-up<span>*</span>
+            </span>
+            <input type="date" name="pick-up" placeholder="mm/dd/yy">
+            </div>
+
+            <div class="book-input">
+            <span>
+                <img src="assets/calendar.png" alt="">
+                Drop-of<span>*</span>
+            </span>
+            <input type="date" name="pick-up" placeholder="mm/dd/yy">
+            </div>
+            <div class="book-button">
+                <button>Search</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="step-section" id="steps">
+    <div class="step-container">
+        <div class="title">
+            <p>Plan your trip now</p>
+            <h1>Quick & easy car rental</h1>
+        </div>
+        <div class="step-tab">
+            <div class="step-content">
+                <img src="assets/car-insurance.png" alt="car-insurance">
+                <h3>Select Car</h3>
+                <p>We offer a big range of vehicles for all your driving needs. We have the perfect car to meet your needs.</p>
+            </div>
+            <div class="step-content">
+                <img src="assets/customer-support.png" alt="customer-support">
+                <h3>Contact Operator</h3>
+                <p>Our knowledgeable and friendly operators are always ready to help with any questions or concerns</p>
+            </div>
+            <div class="step-content">
+                <img src="assets/car (1).png" alt="car">
+                <h3>Let’s Drive</h3>
+                <p>Whether you’re hitting the open road. we’ve got your covered with our wide range of cars.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="vehicle-section" id="models">
+    <div class="vehicle-container">
+        <div class="vehicle-title">
+        <h3>Vehicle Models</h3>
+        <h1>Our rental fleet</h1>
+        <p>Choose from a variety of our amazing vehicles to rent for you next adventure or business trip.</p>
+        </div>
+        <div class="main-selection">
+            <div class="unit-section">
+                <ul class="unit-name" id="car-list"></ul>
+                <img src="" alt="" class="unit-image" id="car-image">
+
+                <div class="car-details">
+                <div class="car-rent"><p id="car-rent"></p> / rent per day</div>
+                <table border="1" cellspacing="0" cellpadding="8">
+                    <tr>
+                        <td class="table-title">Model</td>
+                        <td class="table-data"><p id="car-model"></p></td>
+                    </tr>
+                    <tr>
+                        <td class="table-title">Year</td>
+                        <td class="table-data"><p id="car-year"></p></td>
+                    </tr>
+                    <tr>
+                        <td class="table-title">Doors</td>
+                        <td class="table-data"><p id="car-door"></p></td>
+                    </tr>
+                    <tr>
+                        <td class="table-title">AC</td>
+                        <td class="table-data"><p id="car-ac"></p></td>
+                    </tr>
+                    <tr>
+                        <td class="table-title">Transmission</td>
+                        <td class="table-data"><p id="car-transmission"></p></td>
+                    </tr>
+                    <tr>
+                        <td class="table-title">Fuel</td>
+                        <td class="table-data"><p id="car-fuel"></p></td>
+                    </tr>
+                    </table>
+                    <div class="reserve-btn">
+                        <button>RESERVE NOW</button>
+                    </div>
+                    </div>
+                    
+            </div>
+        </div>
+    </div>
+</section>
+<section class="save-section" id="about">
+    <div class="save-text-container">
+        <h1>Save big with our cheap car rental!</h1>
+        <p>Top Airports. Local Suppliers. <span>24/7</span> Support.</p>
+    </div>
+    <div class="lower-banner">
+        <img src="assets/Lower Banner.png" alt="">
+    </div>
+    <div class="save-sub-text-container">
+        <div class="why-ctn">
+            <h3>Why Choose Us</h3>
+            <h1>Best valued deals you will ever find</h1>
+            <p>Discover the best deals you'll ever find with our unbeatable offers. 
+            We're dedicated to providing you with the best offer for your money, so you can enjoy top quality services and products without breaking the bank.
+            Our deals are designed to give you the ultimate renting experience, so don't miss out on your chance to save big.
+            </p>
+            <button>Find Details ></button>
+        </div>
+        <div class="why-list-ctn">
+            <div class="why-list-in-ctn">
+                <div class="why-img">
+                    <img src="assets/cross country.png" alt="">
+                </div>
+                <div class="sub-why">
+                <h1>Cross Country Drive</h1>
+                <p>Take your driving experience to the next level
+                    with our top-notch vehicles for your cross country adventures.
+                </div>
+                </p>
+            </div>
+            <div class="why-list-in-ctn">
+                <div class="why-img">
+                    <img src="assets/label.png" alt="">
+                </div>
+                <div class="sub-why">
+                <h1>All inclusive Pricing</h1>
+                <p>Get everything you need in one convenient, transparent price with our all-inclusive
+                    pricing policy.
+                </div>
+                </p>
+            </div>
+            <div class="why-list-in-ctn">
+                <div class="why-img">
+                    <img src="assets/hidden.png" alt="">
+                </div>
+                <div class="sub-why">
+                <h1>No Hidden Charges</h1>
+                <p>Enjoy peace of mind with our no hidden charges policy.
+                    We believe in transparent and honest pricing.
+                </div>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="review-section" id="testimonials">
+    <div class="review-container">
+        <div class="review-title">
+            <h3>Reviewed by People</h3>
+            <h1>Client's Testimonials</h1>
+            <p>Discover the positive impact we've made for our clients by reading their testimonials.
+            Our clients have experienced our service and results. and they're eager to share their positive
+            experiences with you.
+            </p>
+        </div>
+        <div id="review-list"></div>
+</section   >
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+  <p class="subtitle">
+    Frequently Asked Questions About the Car Rental Booking Process
+  </p>
+  <div id="faq-list"></div>
+</section>
+<section class="btm-footer" id="contact">
+    <div class="btm-first-container">
+        <div class="left-cont">
+            <h1>Download our app to get the most out of it</h1>
+            <p>Thrown shy denote ten ladies through ask saw. Or by to he going think order event music. Incommode so intention defective at convinced.
+                Led income months itself and houses you.
+            </p>
+            <div>
+                <img src="assets/Play Store.png" alt="playstore">
+                <img src="assets/App Store.png" alt="appstore">
+            </div>
+        </div>
+        <div class="right-cont">
+                <img src="assets/Footer Banner.png" alt="">
+        </div>
+    </div>
+    <div class="btm-scnd-container">
+        <div class="box-1">
+            <a href="#" class="brand-logo">Car<span>Go</span></a>
+            <p>We have big range of vehicles for all your driving needs.
+                We have the perfect car to meet your needs.
+            </p>
+            <div>
+                <span><img src="assets/telephone-call.png" alt="">(123)-456-789</span>
+                <span><img src="assets/email.png" alt="">cargo@gmail.com</span>
+            </div>
+        </div>
+        <div class="box-2">
+            <h1>COMPANY</h1>
+            <a href="">New York</a>
+            <a href="">Careers</a>
+            <a href="">Mobile</a>
+            <a href="">Blog</a>
+            <a href="">How we work></a>
+        </div>
+        <div class="box-3">
+            <h1>WORKING HOURS</h1>
+            <p>Mon - Fri: 9:00AM - 9:00PM</p>
+            <p>Sat: 9:00AM - 19:00PM</p>
+            <p>Sun: Closed</p>
+        </div>
+        <div class="box-4" id="register">
+            <h1>SUBSCRIPTION</h1>
+            <p>Subscribe your Email address for latest news
+                & updates.
+            </p>
+            <input type="text" name="" id="">
+            <button>Submit</button>
+        </div>
+    </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
